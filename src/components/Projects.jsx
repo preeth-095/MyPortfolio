@@ -19,7 +19,7 @@ const projectsData = [
     image: '/images/vrroom.png',
     tech: ['Unity', 'XR Interaction Toolkit', 'C#'],
     filter: 'vr',
-    link: 'https://github.com/preeth-579/VRROOMPROJECT',
+    link: 'https://github.com/preeth-095/VRROOMPROJECT',
   },
   {
     id: 3,
@@ -29,7 +29,7 @@ const projectsData = [
     image: '/images/bowandarrowgame.png',
     tech: ['Unity', 'VRIF', 'C#'],
     filter: 'vr',
-    link: 'https://github.com/preeth-579/BowAndArrowVRGame',
+    link: 'https://github.com/preeth-095/BowAndArrowVRGame',
     demoVideo: 'https://drive.google.com/file/d/1C2DWJhqo4KWEbQI08Vxg23zMAbJ_w8k9/view?usp=sharing',
   },
   {
@@ -50,7 +50,7 @@ const projectsData = [
     image: '/images/vrspacescraper.png',
     tech: ['Unity', 'XR Interaction Toolkit', 'C#', 'Shader Graph'],
     filter: 'vr',
-    link: 'https://github.com/preeth-579/VRSpaceScraper',
+    link: 'https://github.com/preeth-095/VRSpaceScraper',
   },
   {
     id: 6,
