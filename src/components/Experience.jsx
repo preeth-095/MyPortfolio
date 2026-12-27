@@ -1,5 +1,11 @@
 const experienceData = [
   {
+    date: '16 May — 14 August 2026',
+    role: 'XR Developer Intern',
+    company: 'XARC',
+    description: 'Developed XARC Nexus, a centralized XR dashboard for VR/MR training management. Implemented SOP tracking, analytics, device monitoring, and instructor controls. Integrated XR modules, backend services, and realtime communication systems.',
+  },
+  {
     date: '5 — 16 December 2025',
     role: 'VR Developer Trainee',
     company: 'PEC & XARC',

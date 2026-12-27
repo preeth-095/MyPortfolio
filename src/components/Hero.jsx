@@ -4,16 +4,21 @@ export default function Hero() {
       <div className="container hero__content">
         <div className="hero__text">
           <h1 className="hero__heading">
-            I BUILD <span className="gradient-text">IMMERSIVE</span> EXPERIENCE
+            I BUILD <span className="gradient-text">IMMERSIVE</span> EXPERIENCES
           </h1>
 
           <p className="hero__description">
-            I am a dedicated Computer Science and Engineering student with
-            hands-on experience in AR, VR, MR Development.
-            I am eager to contribute to innovative and fast-paced environments
-            where I can grow as an XR developer and make a meaningful impact
-            through creative and technical solutions.
+            I'm a Computer Science and Engineering graduate passionate about Unity development,
+            interactive gameplay systems, augmented reality and virtual reality.
+            I enjoy transforming creative ideas into interactive 3D experiences using
+            Unity, C# and real-time technologies.
           </p>
+
+          <div className="hero__roles">
+            <span className="hero__role-pill hero__role-pill--unity">Unity Developer</span>
+            <span className="hero__role-pill hero__role-pill--xr">AR/VR Developer</span>
+            <span className="hero__role-pill hero__role-pill--game">Game Developer</span>
+          </div>
 
           <div className="hero__actions">
             <a href="#projects" className="btn btn--primary" onClick={(e) => {
@@ -35,16 +40,20 @@ export default function Hero() {
 
           <div className="hero__stats">
             <div>
-              <div className="hero__stat-value">1+</div>
-              <div className="hero__stat-label">YEAR EXP</div>
+              <div className="hero__stat-value">2+</div>
+              <div className="hero__stat-label">Year Exp</div>
             </div>
             <div>
               <div className="hero__stat-value">10+</div>
-              <div className="hero__stat-label">PROJECTS</div>
+              <div className="hero__stat-label">Projects</div>
             </div>
             <div>
-              <div className="hero__stat-value">XR</div>
-              <div className="hero__stat-label">CORE</div>
+              <div className="hero__stat-value">Game &amp; AR/VR</div>
+              <div className="hero__stat-label">Core</div>
+            </div>
+            <div>
+              <div className="hero__stat-value">Unity</div>
+              <div className="hero__stat-label">Game Engine</div>
             </div>
           </div>
 
