@@ -189,7 +189,6 @@ const projectsData = [
       'Implemented filter logic using C# and Visual Scripting.',
     ],
     link: 'https://github.com/preeth-095/AR_FOUNDATION',
-    demoVideo: 'https://drive.google.com/file/d/1cniAc2zAfZDF7SQWQyPYrnR6HDYcynAp/view?usp=sharing',
   },
   {
     id: 13,
@@ -416,6 +415,8 @@ function VideoModal({ project, onClose }) {
               <iframe
                 className="demo-modal__iframe"
                 src={embedUrl}
+                width="100%"
+                height="100%"
                 allow="autoplay; fullscreen"
                 allowFullScreen
                 title={`${project.title} Demo`}
@@ -445,6 +446,20 @@ function VideoModal({ project, onClose }) {
             </div>
           )}
         </div>
+
+        {isDrive && project.demoVideo && (
+          <div className="demo-modal__footer">
+            <a
+              href={project.demoVideo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="demo-modal__external-link"
+              id="demo-modal-external-link"
+            >
+              Open in Google Drive ↗
+            </a>
+          </div>
+        )}
       </div>
     </div>
   )
